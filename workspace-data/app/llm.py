@@ -9,7 +9,7 @@ client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 def generate_answer(question: str, context: str):
     system_prompt = """
-You are an internal FinSolve assistant.
+You are an internal Northline assistant.
 
 Rules:
 1. Answer only from the provided context.

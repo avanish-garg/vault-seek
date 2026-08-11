@@ -1,6 +1,6 @@
 Engineering Data: 
 
-- Documents FinSolve’s complete technical architecture and engineering processes.
+- Documents Northline’s complete technical architecture and engineering processes.
 - Includes microservices, CI/CD pipelines, security models, and compliance (GDPR, DPDP, PCI-DSS).
 - Covers development standards, DevOps practices, monitoring, and future tech roadmap (AI, blockchain).
 - Owned by the Engineering Team; updated quarterly.
@@ -10,7 +10,7 @@ Engineering Data:
 
 Finance Department Data
 
-- Documents FinSolve’s quarterly financial performance for the year 2024.
+- Documents Northline’s quarterly financial performance for the year 2024.
 - Includes revenue, income, gross margin, marketing spend, vendor costs, and cash flow data.
 - Provides detailed expense breakdowns and risk mitigation strategies for each quarter.
 - Owned by the Finance Team; updated quarterly.

@@ -36,7 +36,7 @@ def check_guardrails(question: str):
         if pattern in q:
             return {
                 "blocked": True,
-                "reason": "Out-of-scope question. This assistant only answers FinSolve internal document questions."
+                "reason": "Out-of-scope question. This assistant only answers Northline internal document questions."
             }
 
     return {

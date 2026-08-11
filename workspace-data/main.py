@@ -6,7 +6,7 @@ import streamlit as st
 API_BASE = "http://127.0.0.1:8000"
 
 st.set_page_config(
-    page_title="FinSolve RAG Chatbot",
+    page_title="Northline RAG Chatbot",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
@@ -533,7 +533,7 @@ st.markdown('<div class="main-shell">', unsafe_allow_html=True)
 # ── Header ───────────────────────────────────────────────────────────────────
 st.markdown("""
 <div class="hero-header">
-    <div class="hero-logo">⬡ FinSolve Intelligence Platform</div>
+    <div class="hero-logo">⬡ Northline Intelligence Platform</div>
     <div class="hero-title">Internal RAG Chatbot</div>
     <div class="hero-sub">// Retrieval-Augmented Generation · Role-Based Access · Real-Time Answers</div>
 </div>
@@ -541,7 +541,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 ticker_text = (
-    "FINSOLVE RAG &nbsp;·&nbsp; "
+    "NORTHLINE RAG &nbsp;·&nbsp; "
     "<span>SYSTEM STATUS:</span> <span class='up'>ONLINE</span> &nbsp;·&nbsp; "
     "MODEL: <span>LLAMA-3.3-70B</span> &nbsp;·&nbsp; "
     "VECTOR DB: <span>CHROMA</span> &nbsp;·&nbsp; "
@@ -549,7 +549,7 @@ ticker_text = (
     "LATENCY: <span class='up'>12ms</span> &nbsp;·&nbsp; "
     "QUERIES TODAY: <span>847</span> &nbsp;·&nbsp; "
     "ACCURACY: <span class='up'>94.3%</span> &nbsp;·&nbsp; "
-    "FINSOLVE RAG &nbsp;·&nbsp; "
+    "NORTHLINE RAG &nbsp;·&nbsp; "
     "<span>SYSTEM STATUS:</span> <span class='up'>ONLINE</span> &nbsp;·&nbsp; "
     "MODEL: <span>LLAMA-3.3-70B</span> &nbsp;·&nbsp; "
     "VECTOR DB: <span>CHROMA</span> &nbsp;·&nbsp; "
@@ -582,7 +582,7 @@ if st.session_state.user is None:
         <div class="info-card fade-up">
             <div class="info-title">Secure Enterprise Knowledge Access</div>
             <div class="info-body">
-                FinSolve Internal RAG is designed for controlled document retrieval,
+                Northline Internal RAG is designed for controlled document retrieval,
                 role-based access, and fast question answering across protected company knowledge.
                 Sign in to continue and access only the data permitted for your account.
             </div>
@@ -671,7 +671,7 @@ else:
 
         st.markdown(f"""
         <div class="answer-card fade-up">
-            <div class="answer-label">FinSolve Intelligence</div>
+            <div class="answer-label">Northline Intelligence</div>
             {answer_html}
             <div class="sources-wrap">
                 <div class="sources-label">Sources</div>
